@@ -6,6 +6,12 @@ from sklearn.metrics import r2_score, mean_absolute_error
 
 st.set_page_config(page_title="Student Performance Predictor", page_icon="🎓")
 st.title("🎓 Student Performance Predictor")
+st.markdown("### Group No. 11")
+st.caption("Group Members:")
+st.caption("Nayab Aziz Butt (25-ARID-5057)")
+st.caption("Noor Fatima (25-ARID-5059)")
+st.caption("Rabia Abbas (25-ARID-5060)")
+st.caption("Taha Aftab (25-ARID-5076)")
 st.write("Enter a student's details below to predict their exam score.")
 
 @st.cache_data
